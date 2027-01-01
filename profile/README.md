@@ -19,3 +19,7 @@ We are building energy benchmarks that stay current: measurements that compare p
 ## Where we are
 
 The project is at an early stage and there are no published results yet. The pilot covers three tasks (`n-body`, `binary-trees`, and `json-transform`) in C, C#, Java, and Python.
+
+## Brand
+
+The Joulemark name, logo, and brand files are all rights reserved, see [NOTICE](https://github.com/joulemark/.github/blob/main/NOTICE.md).
