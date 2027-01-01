@@ -5,7 +5,7 @@ Rules:
 - Same writing rules as the README template: facts only, US English, short sentences, sentence case headings.
 - Describe only what exists: remove commands and paths the repository does not have yet.
 - Keep the section order. Add no other sections.
-- Replace <name>, <team>, and <security contact>. Keep "Benchmark programs" only in `language-<name>` repositories.
+- Replace <name> and <team>. Keep "Benchmark programs" only in `language-<name>` repositories.
 Remove this comment and all others in the repository file.
 -->
 # Contributing to <name>
@@ -104,4 +104,4 @@ The description contains:
 
 - Never commit secrets, personal data, or customer data. Test data is synthetic.
 - Code from a pull request does not run on the measurement machine.
-- Do not report vulnerabilities in a public issue. Report them privately to <security contact>.
+- Do not report vulnerabilities in a public issue. Use "Report a vulnerability" under the "Security" tab of the repository.
