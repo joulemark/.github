@@ -9,7 +9,7 @@ Energy use is a visible, comparable property of software, so that developers can
 
 ## Mission
 
-We are building energy benchmarks that stay current: measurements that compare programming languages, their variants, and their versions over time.
+We measure what code consumes, openly and repeatedly, so that developers can make decisions based on current data.
 
 - **Measured, not guessed:** energy, CPU usage, and RAM usage, to be recorded on a dedicated physical Linux machine.
 - **Traceable:** every result will show when and how it was measured.
