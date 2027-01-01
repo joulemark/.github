@@ -6,6 +6,7 @@ Rules:
 - Describe only what exists. Mark the rest under "Status".
 - US English, short sentences, sentence case headings.
 - Asset URLs are absolute and point to `joulemark/.github` (raw).
+- No top-level heading: the logo is followed by the purpose sentence.
 - Keep the section order. Drop "Usage" if there is nothing to run. Add no other sections.
 Remove this comment and all others in the repository README.
 -->
@@ -13,8 +14,6 @@ Remove this comment and all others in the repository README.
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joulemark/.github/main/assets/logo/lockup-horizontal-on-dark.svg">
   <img src="https://raw.githubusercontent.com/joulemark/.github/main/assets/logo/lockup-horizontal-on-light.svg" alt="Joulemark" width="280">
 </picture>
-
-# <repository>
 
 <!-- Purpose: one sentence, at most 25 words. What the repository is for. -->
 
