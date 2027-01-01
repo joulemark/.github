@@ -9,6 +9,7 @@ Organization profile, shared templates, and brand notice of Joulemark.
 
 - [Organization profile](profile/README.md)
 - [Repository README template](templates/readme-repo.md)
+- [Repository contributing template](templates/contributing-repo.md)
 - Logo files in `assets/logo/`
 - [Brand notice](NOTICE.md)
 
