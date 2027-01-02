@@ -10,6 +10,7 @@ Organization profile, shared templates, and brand notice of Joulemark.
 - [Organization profile](profile/README.md)
 - [Repository README template](templates/readme-repo.md)
 - [Repository contributing template](templates/contributing-repo.md)
+- [Contributing guide](CONTRIBUTING.md)
 - [Shared files of the language repositories](templates/shared.just), updated there with `just sync-shared`
 - Logo files in `assets/logo/`
 - [Brand notice](NOTICE.md)
@@ -20,7 +21,7 @@ Organization profile, shared templates, and brand notice of Joulemark.
 
 ## Status
 
-Community files such as a contributing guide are not written yet.
+The contributing guide is written. Other community files, such as a code of conduct and issue templates, are not written yet.
 
 ## License
 
